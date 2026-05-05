@@ -1,0 +1,2 @@
+# FancyMCP
+Test MCP Server
